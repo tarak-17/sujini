@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Daniel & Grace · Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    /* minimal styles so the loader shows instantly, before the app JS/CSS loads */
+    html,body{margin:0;padding:0;}
+    body{background:radial-gradient(130% 90% at 50% 0%,#fdf8f1 0%,#faf5ee 45%,#f6ede2 100%);font-family:'Montserrat',sans-serif;}
+    #loader{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      background:radial-gradient(120% 90% at 50% 40%,#fff9f2,#f6ede2);transition:opacity .8s ease;}
+    #loader.hide{opacity:0;pointer-events:none;}
+    .load-ring{width:58px;height:58px;border-radius:50%;border:2px solid rgba(198,166,98,.25);border-top-color:#c6a662;animation:ldspin 1s linear infinite;}
+    @keyframes ldspin{to{transform:rotate(360deg);}}
+    .load-text{margin-top:20px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#786258;}
+  </style>
+</head>
+<body>
+  <div id="loader"><div class="load-ring"></div><div class="load-text">preparing something lovely</div></div>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
