@@ -47,6 +47,8 @@ wedding-invite-react/
     ├── main.jsx          # React entry
     ├── App.jsx           # state + layout
     ├── config.js         # ← EDIT YOUR WEDDING DETAILS HERE
+    ├── loader.js             # loading heart
+    ├── fonts.css             # self-hosted fonts
     ├── index.css         # all styles
     ├── svg.js            # small helpers
     ├── assets/           # doors, aisle, seal, flowers, paper

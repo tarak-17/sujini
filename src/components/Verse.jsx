@@ -5,7 +5,7 @@ import eucalyptus from '../assets/eucalyptus.webp'
 export function Verse({ text, reference }) {
   return (
     <section className="verse-sec">
-      <img className="botanical right" src={eucalyptus} alt="" />
+      <img className="botanical right" src={eucalyptus} alt="" fetchpriority="low" />
       <div className="wrap center">
         <Reveal>
           <p className="verse">“{text}”<span className="ref">{reference}</span></p>

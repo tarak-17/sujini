@@ -1,4 +1,6 @@
+import { useEffect, useRef } from 'react'
 import { CONFIG } from '../config'
+import { finishLoading } from '../loader'
 import wall from '../assets/wall.webp'
 import doorLeft from '../assets/door-left.webp'
 import doorRight from '../assets/door-right.webp'
@@ -10,8 +12,11 @@ import seal from '../assets/seal.webp'
 // An ivory and gold church gate among the clouds. Tapping the seal parts the clouds, swings the
 // doors open onto the church aisle and walks the viewer in. Only transform/opacity are animated.
 export function Gate({ opened, onOpen }) {
+  const ref = useRef(null)
+  useEffect(() => finishLoading([...ref.current.querySelectorAll('img')]), [])
+
   return (
-    <div id="gate" className={opened ? 'open' : ''}>
+    <div id="gate" ref={ref} className={opened ? 'open' : ''}>
       <div className="facade">
         <div className="inside"><img src={aisle} alt="" /></div>
         <div className="doorway">
